@@ -12,8 +12,15 @@
     <generator>Hugo</generator>
     <language>en-us</language>
     <copyright>2022 Darshan Rander |</copyright>
-    <lastBuildDate>Tue, 24 Nov 2026 00:00:00 +0530</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0530</lastBuildDate>
     <atom:link href="https://blog.darshanrander.com/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>OwnPreview #2: Wiring KEDA to scale from zero</title>
+      <link>https://blog.darshanrander.com/posts/tech/ownpreview-2/</link>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0530</pubDate>
+      <guid>https://blog.darshanrander.com/posts/tech/ownpreview-2/</guid>
+      <description>Deploying preview apps on Kubernetes and wiring up KEDA HTTP Add-on to scale from zero.</description>
+    </item>
     <item>
       <title>OwnPreview #1: Building Images with BuildKit</title>
       <link>https://blog.darshanrander.com/posts/tech/ownpreview-1/</link>
